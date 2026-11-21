@@ -46,13 +46,13 @@
         };
 
         cb_Ctrl_V {
-            bindings = <&kp LC(X)>;
+            bindings = <&kp LC(V)>;
             key-positions = <12 13>;
             layers = <0>;
         };
 
         cb_Ctrl_X {
-            bindings = <&kp LC(V)>;
+            bindings = <&kp LC(X)>;
             key-positions = <23 24>;
             layers = <0>;
         };
@@ -86,10 +86,29 @@
             key-positions = <17 18>;
             layers = <1>;
         };
+
+        cb_Num_Dot {
+            bindings = <&kp DOT>;
+            key-positions = <28 29>;
+        };
     };
 
     macros {
-        seq_1: sequence1 {
+        seq_1: seq_1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp S &kp E &kp A &kp N &kp DOT &kp C &kp H &kp E &kp N>;
+            label = "SEQ_1";
+        };
+
+        seq_2: seq_2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp S &kp E &kp A &kp N &kp DOT &kp C &kp H &kp E &kp N &kp AT &kp C &kp N &kp T &kp R &kp L &kp I &kp N &kp E &kp DOT &kp C &kp O &kp M>;
+            label = "SEQ_2";
+        };
+
+        seq_3: sequence1 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
             bindings = <&kp N6 &kp N0 &kp N0 &kp N1 &kp N0 &kp N0 &kp LS(O) &kp F &kp F &kp I &kp C &kp E &kp EXCL &kp EXCL &kp PLUS &kp PLUS &kp EXCL &kp EXCL &kp PLUS &kp PLUS>;
@@ -102,7 +121,6 @@
 
         // ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄
 
-
         BASE {
             bindings = <
           &kp Q  &kp W  &kp E         &kp R        &kp T        &kp Y          &kp U        &kp I        &kp O    &kp P
@@ -112,48 +130,43 @@
             >;
         };
 
+        CHAR_FN {
+            bindings = <
+           &kp EXCL   &kp AT         &kp HASH      &kp DLLR   &kp PRCNT         &none  &kp F7  &kp F8  &kp F9  &kp F12
+           &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp PLUS   &kp MINUS         &none  &kp F4  &kp F5  &kp F6  &kp F11
+&kp GRAVE  &kp TILDE  &kp BACKSLASH  &kp PIPE      &kp EQUAL  &kp UNDERSCORE    &none  &kp F1  &kp F2  &kp F3  &kp F10  &none
+                                     &none         &none      &none             &none  &none   &none
+            >;
+        };
 
         NUM {
             bindings = <
-       &none  &none  &mo 3  &none  &kp LEFT_PARENTHESIS    &kp RIGHT_PARENTHESIS  &kp N7     &kp N8      &kp N9  &none
-       &none  &none  &mo 4  &none  &kp LBKT                &kp RBKT               &kp N4     &kp N5      &kp N6  &none
+       &none  &none  &mo 4  &none  &kp LEFT_PARENTHESIS    &kp RIGHT_PARENTHESIS  &kp N7     &kp N8      &kp N9  &none
+       &none  &none  &mo 3  &none  &kp LBKT                &kp RBKT               &kp N4     &kp N5      &kp N6  &none
 &none  &none  &none  &mo 5  &none  &kp LEFT_BRACE          &kp RIGHT_BRACE        &kp N1     &kp N2      &kp N3  &none  &none
-                     &none  &none  &none                   &kp BACKSPACE          &kp KP_N0  &kp PERIOD
+                     &none  &none  &none                   &kp BACKSPACE          &kp KP_N0  &kp DELETE
             >;
         };
-
-
-        CHAR_FN {
-            bindings = <
-           &kp EXCL   &kp AT         &kp HASH      &kp DLLR        &kp PRCNT    &none  &kp F7  &kp F8  &kp F9  &kp F12
-           &kp CARET  &kp AMPERSAND  &kp ASTERISK  &kp PLUS        &kp MINUS    &none  &kp F4  &kp F5  &kp F6  &kp F11
-&kp GRAVE  &kp TILDE  &kp BACKSLASH  &kp PIPE      &kp UNDERSCORE  &kp EQUAL    &none  &kp F1  &kp F2  &kp F3  &kp F10  &none
-                                     &none         &none           &none        &none  &none   &none
-            >;
-        };
-
 
         ARROW {
             bindings = <
-       &seq_1  &studio_unlock  &none  &none  &none    &kp DELETE  &kp HOME  &kp UP    &kp END    &none
-       &none   &bt BT_CLR_ALL  &none  &none  &none    &none       &kp LEFT  &kp DOWN  &kp RIGHT  &none
-&none  &none   &none           &none  &none  &none    &none       &none     &none     &none      &none  &none
-                               &none  &none  &none    &none       &none     &none
+       &seq_1  &none  &none  &none  &none    &none  &none           &none           &none            &none
+       &seq_2  &none  &none  &none  &none    &none  &kp HOME        &kp UP_ARROW    &kp END          &none
+&none  &seq_3  &none  &none  &none  &none    &none  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &none  &none
+                      &none  &none  &none    &none  &none           &none
             >;
 
             label = "ARROW";
         };
-
 
         MOUSE {
             bindings = <
        &none  &none  &none  &none  &none    &msc SCRL_UP    &mkp LCLK       &mmv MOVE_UP     &mkp RCLK        &none
        &none  &none  &none  &none  &none    &msc SCRL_DOWN  &mmv MOVE_LEFT  &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &none
 &none  &none  &none  &none  &none  &none    &none           &msc SCRL_LEFT  &msc SCRL_RIGHT  &none            &none  &none
-                     &none  &none  &none    &none           &none           &none
+                     &none  &none  &none    &studio_unlock  &bt BT_CLR_ALL  &none
             >;
         };
-
 
         SHORT {
             bindings = <
