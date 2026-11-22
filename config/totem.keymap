@@ -60,36 +60,37 @@
         cb_Num_Equal {
             bindings = <&kp EQUAL>;
             key-positions = <27 28>;
-            layers = <1>;
+            layers = <2>;
         };
 
         cb_Num_Plus {
             bindings = <&kp PLUS>;
             key-positions = <6 7>;
-            layers = <1>;
+            layers = <2>;
         };
 
         cb_Num_Minus {
             bindings = <&kp MINUS>;
             key-positions = <16 17>;
-            layers = <1>;
+            layers = <2>;
         };
 
         cb_Num_Multiply {
             bindings = <&kp ASTERISK>;
             key-positions = <7 8>;
-            layers = <1>;
+            layers = <2>;
         };
 
         cb_Num_Divide {
             bindings = <&kp SLASH>;
             key-positions = <17 18>;
-            layers = <1>;
+            layers = <2>;
         };
 
         cb_Num_Dot {
             bindings = <&kp DOT>;
             key-positions = <28 29>;
+            layers = <2>;
         };
     };
 
@@ -126,7 +127,7 @@
           &kp Q  &kp W  &kp E         &kp R        &kp T        &kp Y          &kp U        &kp I        &kp O    &kp P
           &kp A  &kp S  &mt LCTRL D   &mt LSHFT F  &kp G        &kp H          &mt RSHFT J  &mt RCTRL K  &kp L    &kp SEMICOLON
 &kp CAPS  &kp Z  &kp X  &kp C         &kp V        &kp B        &kp N          &kp M        &kp COMMA    &kp DOT  &kp SLASH      &kp SINGLE_QUOTE
-                        &kp LEFT_GUI  &mo 1        &kp SPACE    &kp BACKSPACE  &lt 2 TAB    &kp ENTER
+                        &kp LEFT_GUI  &mo 2        &kp SPACE    &kp BACKSPACE  &lt 1 TAB    &kp ENTER
             >;
         };
 
