@@ -59,7 +59,7 @@
 
         cb_Num_Equal {
             bindings = <&kp EQUAL>;
-            key-positions = <27 28>;
+            key-positions = <28 29>;
             layers = <2>;
         };
 
@@ -89,7 +89,7 @@
 
         cb_Num_Dot {
             bindings = <&kp DOT>;
-            key-positions = <28 29>;
+            key-positions = <28 27>;
             layers = <2>;
         };
     };
@@ -142,19 +142,19 @@
 
         NUM {
             bindings = <
-       &none  &none  &mo 4  &none  &kp LEFT_PARENTHESIS    &kp RIGHT_PARENTHESIS  &kp N7     &kp N8      &kp N9  &none
-       &none  &none  &mo 3  &none  &kp LBKT                &kp RBKT               &kp N4     &kp N5      &kp N6  &none
-&none  &none  &none  &mo 5  &none  &kp LEFT_BRACE          &kp RIGHT_BRACE        &kp N1     &kp N2      &kp N3  &none  &none
-                     &none  &none  &none                   &kp BACKSPACE          &kp KP_N0  &kp DELETE
+       &bt BT_CLR_ALL  &none  &mo 4  &none  &kp LEFT_PARENTHESIS    &kp RIGHT_PARENTHESIS  &kp N7     &kp N8      &kp N9  &none
+       &studio_unlock  &none  &mo 3  &none  &kp LBKT                &kp RBKT               &kp N4     &kp N5      &kp N6  &none
+&none  &none           &none  &mo 5  &none  &kp LEFT_BRACE          &kp RIGHT_BRACE        &kp N1     &kp N2      &kp N3  &none  &none
+                              &none  &none  &none                   &kp BACKSPACE          &kp KP_N0  &kp DELETE
             >;
         };
 
         ARROW {
             bindings = <
-       &seq_1  &none  &none  &none  &none    &none  &none           &none           &none            &none
-       &seq_2  &none  &none  &none  &none    &none  &kp HOME        &kp UP_ARROW    &kp END          &none
-&none  &seq_3  &none  &none  &none  &none    &none  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &none  &none
-                      &none  &none  &none    &none  &none           &none
+       &none  &none  &none  &none  &none    &none  &kp HOME        &none           &kp END          &none
+       &none  &none  &none  &none  &none    &none  &kp LEFT_ARROW  &kp UP_ARROW    &kp RIGHT_ARROW  &none
+&none  &none  &none  &none  &none  &none    &none  &none           &kp DOWN_ARROW  &none            &none  &none
+                     &none  &none  &none    &none  &none           &none
             >;
 
             label = "ARROW";
@@ -165,7 +165,7 @@
        &none  &none  &none  &none  &none    &msc SCRL_UP    &mkp LCLK       &mmv MOVE_UP     &mkp RCLK        &none
        &none  &none  &none  &none  &none    &msc SCRL_DOWN  &mmv MOVE_LEFT  &mmv MOVE_DOWN   &mmv MOVE_RIGHT  &none
 &none  &none  &none  &none  &none  &none    &none           &msc SCRL_LEFT  &msc SCRL_RIGHT  &none            &none  &none
-                     &none  &none  &none    &studio_unlock  &bt BT_CLR_ALL  &none
+                     &none  &none  &none    &none           &none           &none
             >;
         };
 
